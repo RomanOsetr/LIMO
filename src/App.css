@@ -1,0 +1,101 @@
+/* =========================
+   LIMO Theme Variables
+   ========================= */
+
+/* ===== LIGHT THEME ===== */
+:root {
+
+  /* font */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Backgrounds */
+  --color-bg-primary: #F5F7F6;
+  --color-bg-secondary: #FFFFFF;
+  --color-bg-tertiary: #E9EEEC;
+
+  /* Text */
+  --color-text-primary: #1C1F1E;
+  --color-text-secondary: #5C6461;
+  --color-text-muted: #8B9491;
+
+  /* Brand / Accent */
+  --color-accent-primary: #1F7A6C;
+  --color-accent-hover: #17665A;
+  --color-accent-soft: #DDF3EF;
+
+  /* Buttons */
+  --color-button-primary-bg: var(--color-accent-primary);
+  --color-button-primary-text: #FFFFFF;
+  --color-button-secondary-bg: #E9EEEC;
+  --color-button-secondary-text: #1C1F1E;
+
+  /* Borders */
+  --color-border-primary: #D6DEDA;
+  --color-border-focus: #1F7A6C;
+
+  /* Cards */
+  --color-card-bg: #FFFFFF;
+  --color-card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  /* Status */
+  --color-success: #2E9E6F;
+  --color-warning: #E6A23C;
+  --color-danger: #D64545;
+}
+
+
+/* ===== DARK THEME ===== */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --color-bg-primary: #121615;
+  --color-bg-secondary: #1B2120;
+  --color-bg-tertiary: #222928;
+
+  /* Text */
+  --color-text-primary: #F2F5F4;
+  --color-text-secondary: #A7B1AD;
+  --color-text-muted: #7B8582;
+
+  /* Brand / Accent */
+  --color-accent-primary: #33B89F;
+  --color-accent-hover: #2AA38C;
+  --color-accent-soft: #1E3A36;
+
+  /* Buttons */
+  --color-button-primary-bg: var(--color-accent-primary);
+  --color-button-primary-text: #0F1413;
+  --color-button-secondary-bg: #222928;
+  --color-button-secondary-text: #F2F5F4;
+
+  /* Borders */
+  --color-border-primary: #2E3634;
+  --color-border-focus: #33B89F;
+
+  /* Cards */
+  --color-card-bg: #1B2120;
+  --color-card-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+
+  /* Status */
+  --color-success: #4DD4A5;
+  --color-warning: #F2B84B;
+  --color-danger: #FF6B6B;
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* =========================
+   Global Styles
+   ========================= */
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  button{
+    cursor: pointer;
+  }
+}
