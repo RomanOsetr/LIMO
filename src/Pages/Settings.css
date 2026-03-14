@@ -1,0 +1,33 @@
+@import '../App.css';
+
+.settings-page {
+    min-height: 70vh;
+    padding: 20px;
+}
+
+.settings-box {
+    max-width: 420px;
+    border: 1px solid var(--color-border-primary);
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+    box-shadow: var(--color-card-shadow);
+    padding: 20px;
+}
+
+.settings-box h2 {
+    color: var(--color-text-primary);
+    margin-bottom: 8px;
+}
+
+.settings-box p {
+    color: var(--color-text-secondary);
+    margin-bottom: 14px;
+}
+
+.settings-box button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    background-color: var(--color-button-primary-bg);
+    color: var(--color-button-primary-text);
+}

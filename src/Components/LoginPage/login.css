@@ -8,6 +8,7 @@
     width:30%;
     margin: auto;
     margin-top: 10vh;
+    margin-bottom: 10vh;
     border: var(--color-border-primary) 3px solid;
     border-radius: 15px;
     background-color: var(--color-bg-primary);

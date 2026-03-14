@@ -1,0 +1,70 @@
+@import '../../App.css';
+
+.register-container {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 470px;
+    width:30%;
+    margin: auto;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    border: var(--color-border-primary) 3px solid;
+    border-radius: 15px;
+    background-color: var(--color-bg-primary);
+    box-shadow: var(--color-card-shadow);
+    h1{
+        color: var(--color-text-primary);
+        padding-top: 15px;
+        margin-bottom: 20px;
+        font-size: 40px
+    }
+
+    .inputs{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 30px;
+        input{
+            padding: 10px;
+            border: var(--color-border-primary) 1px solid;
+            border-radius: 5px;
+            background-color: var(--color-bg-secondary);
+            color: var(--color-text-primary);
+            font-size: 16px;
+            &:focus{
+                outline: none;
+                border-color: var(--color-border-focus);
+                box-shadow: 0 0 5px var(--color-border-focus);
+            }
+        }
+    }
+
+    .label{
+        display: flex;
+        margin-left: 7%;
+        
+        align-items: center;
+        margin-top: 50px;
+        font-size: 14px;
+        color: var(--color-text-secondary);
+        a{
+            color: var(--color-accent-primary);
+            text-decoration: none;
+            margin-left: 10%;
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .register-btn{
+        margin-top: 30px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        background-color: var(--color-button-primary-bg);
+        color: var(--color-button-primary-text);
+        font-size: 16px;
+    }
+}

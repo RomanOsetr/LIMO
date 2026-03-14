@@ -1,8 +1,8 @@
-/* =========================
-   LIMO Theme Variables
-   ========================= */
+/*
+Theme Variables
+*/
 
-/* ===== LIGHT THEME ===== */
+/*  LIGHT THEME  */
 :root {
 
   /* font */
@@ -44,7 +44,7 @@
 }
 
 
-/* ===== DARK THEME ===== */
+/*  DARK THEME  */
 [data-theme="dark"] {
   /* Backgrounds */
   --color-bg-primary: #121615;
@@ -89,9 +89,9 @@
 
 
 
-/* =========================
+/* 
    Global Styles
-   ========================= */
+*/
 body {
   background-color: var(--color-bg-primary);
   color: var(--color-text-primary);
